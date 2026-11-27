@@ -1,0 +1,16 @@
+server:
+  port: 8000
+
+spring:
+  application:
+    name: orbix-mcp-server
+
+  ai:
+    mcp:
+      server:
+        name: orbix
+        version: 0.0.1
+        protocol: STREAMABLE
+        type: SYNC
+        annotation-scanner:
+          enabled: true
